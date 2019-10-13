@@ -21,7 +21,7 @@ DISC:
   walletUrls:
   - http://someuser:somepass@127.0.0.1:63336
   pledgeThreshold: 5
-  sendThreshold: 1
+  sendThreshold: 5
   moveOtherPledges: true
 LHD:
   pledgeTo: 37vyzxepZ2foekG9ih7MzUy5HhDa61fDCy
